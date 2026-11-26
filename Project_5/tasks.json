@@ -1,0 +1,17 @@
+{
+ "next_id": 4,
+ "tasks": [
+  {
+   "id": 2,
+   "title": "Изучить Go",
+   "status": "done",
+   "priority": 2
+  },
+  {
+   "id": 3,
+   "title": "Написать API",
+   "status": "new",
+   "priority": 3
+  }
+ ]
+}

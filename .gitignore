@@ -17,6 +17,8 @@
 
 # Временные файлы
 *.log
+/tasks.json
+/my-tasks.json
 *.tmp
 .DS_Store
 Thumbs.db
