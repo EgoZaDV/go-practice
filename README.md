@@ -4,3 +4,4 @@
 - [Практические работы 1-2](Project_1_2/README.md)
 - [Практическая работа 3](Project_3/README.md)
 - [Практическая работа 4](Project_4/README.md)
+- [Практическая работа 5](Project_5/README.md)
