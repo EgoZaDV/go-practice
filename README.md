@@ -7,3 +7,4 @@
 - [Практическая работа 5](Project_5/README.md)
 - [Практическая работа 6](Project_6/README.md)
 - [Практическая работа 7](Project_7/README.md)
+- [Практическая работа 8](Project_8/README.md)
